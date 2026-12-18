@@ -1,0 +1,14 @@
+# Binaries / build outputs
+*.apk
+*.aab
+
+# Signing secrets (never commit)
+*.jks
+*.keystore
+keystore.properties
+
+# Test artifacts (large / regenerable)
+tests/screenshots/
+tools/emulator.log
+tools/screenshot.png
+tools/sample-media/
