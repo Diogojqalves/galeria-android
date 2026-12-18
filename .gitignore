@@ -1,13 +1,27 @@
-# Binaries / build outputs
-*.apk
-*.aab
-
-# Signing secrets (never commit)
+# ---- Secrets (never commit) ----
+# Release signing
 *.jks
 *.keystore
+*.p12
+*.pem
 keystore.properties
+**/keystore/
+# Local machine config (SDK path)
+local.properties
+# Env / credentials
+.env
+.env.*
+*credentials*.json
+secrets.properties
+google-services.json
 
-# Test artifacts (large / regenerable)
+# ---- Binaries / build outputs ----
+*.apk
+*.aab
+.gradle/
+build/
+
+# ---- Test artifacts (large / regenerable) ----
 tests/screenshots/
 tools/emulator.log
 tools/screenshot.png
